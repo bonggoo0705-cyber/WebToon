@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#15131e" />
+  <meta name="description" content="꽃과 나무의 사연을 그리는 웹툰 작가의 작품 아카이브" />
+  <title>꽃과 나무의 사연 — WEBTOON</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <section id="home" class="home-view">
+      <header class="topbar"><a class="brand" href="#home"><span>F</span>OREST <i>×</i> BLOOM</a><button class="menu" type="button" aria-label="작품 목록으로 이동" data-scroll>WORKS</button></header>
+      <section class="hero">
+        <p class="eyebrow">ILLUSTRATED STORIES · 2026</p>
+        <h1>꽃이 피는 순간,<br /><em>이야기가 시작됩니다.</em></h1>
+        <div class="hero-line"></div>
+        <p class="intro">꽃과 나무가 품은 오래된 사연을 오늘의 감정으로 다시 그립니다. 기억, 계절, 그리고 서로를 알아보는 마음에 관한 웹툰을 만듭니다.</p>
+        <div class="artist"><div class="artist-mark">花</div><div><b>작가 소개</b><p>빛과 물성, 일상 속 판타지를 좋아합니다.<br />작은 감정이 오래 남는 장면을 그려요.</p></div></div>
+      </section>
+      <section id="works" class="works-section">
+        <div class="section-title"><p class="eyebrow">SELECT A STORY</p><h2>작품</h2></div>
+        <div class="work-grid">
+          <button class="work-card featured" type="button" data-work="연꽃"><span class="card-no">01</span><span class="lotus-drawing">✦</span><span class="card-copy"><small>MODERN ROMANCE FANTASY</small><strong>연꽃이 지는 밤</strong><em>기억이 피어나는 밤, 다시 만난 우리</em><span>1–2화 보기</span></span></button>
+          <button class="work-card coming" type="button" data-work="작품2"><span class="card-no">02</span><span class="card-copy"><small>COMING SOON</small><strong>작품 2</strong><em>새로운 꽃의 사연을 준비하고 있어요.</em><span>준비 중</span></span></button>
+          <button class="work-card coming moss" type="button" data-work="작품3"><span class="card-no">03</span><span class="card-copy"><small>COMING SOON</small><strong>작품 3</strong><em>다음 계절에 만나요.</em><span>준비 중</span></span></button>
+        </div>
+      </section>
+      <footer>© 2026 FOREST × BLOOM &nbsp;·&nbsp; ALL RIGHTS RESERVED</footer>
+    </section>
+
+    <section id="reader" class="reader-view" hidden aria-live="polite">
+      <header class="reader-header"><button class="text-button" type="button" data-home>작품 목록</button><div><p id="reader-kicker">MODERN ROMANCE FANTASY</p><h2 id="reader-title">연꽃이 지는 밤</h2></div><button class="text-button" type="button" data-home>닫기</button></header>
+      <div class="episode-nav"><button id="prev" type="button">이전 화</button><strong id="episode-label">1화</strong><button id="next" type="button">다음 화</button></div>
+      <article class="comic-frame"><img id="comic-image" alt="연꽃이 지는 밤 1화" /></article>
+      <div class="bottom-nav"><button id="prev-bottom" type="button">이전 화</button><button class="home-pill" type="button" data-home>작품 목록</button><button id="next-bottom" type="button">다음 화</button></div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

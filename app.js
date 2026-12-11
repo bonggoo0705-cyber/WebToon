@@ -1,4 +1,4 @@
-const works={"연꽃":{title:"연꽃이 지는 밤",kicker:"MODERN ROMANCE FANTASY",episodes:["lotus/episode-1.png","lotus/episode-2.png"]}};
+const works={"연꽃":{title:"연꽃이 지는 밤",kicker:"MODERN ROMANCE FANTASY",episodes:["lotus/sec_1.png","lotus/sec_2.png","lotus/sec_3.png"]}};
 const home=document.querySelector('.home-view'),reader=document.querySelector('#reader'),img=document.querySelector('#comic-image'),title=document.querySelector('#reader-title'),kicker=document.querySelector('#reader-kicker'),label=document.querySelector('#episode-label');let active,episode=0;
 function openWork(name){const work=works[name];if(!work){alert(`${name}은(는) 곧 공개됩니다.`);return}active=work;episode=0;title.textContent=work.title;kicker.textContent=work.kicker;home.hidden=true;reader.hidden=false;render();window.scrollTo({top:0})}
 function render(){img.src=active.episodes[episode];img.alt=`${active.title} ${episode+1}화`;label.textContent=`${episode+1}화`;[document.querySelector('#prev'),document.querySelector('#prev-bottom')].forEach(b=>b.disabled=episode===0);[document.querySelector('#next'),document.querySelector('#next-bottom')].forEach(b=>b.disabled=episode===active.episodes.length-1)}
